@@ -45,6 +45,7 @@ for all supported targets and run unit tests.
       specify or update them through a Windows GUI. If you're on windows open the **Credential
       Manager** app and go to **Windows Credentials**. Then correct your git credentials stored
       under `git:https://gitlab.com` before trying to clone again.
+    - If you get "Docker version 17.12.0 or later required" error on MacOS, enable external logins [as explained here](https://stackoverflow.com/a/22255174/4367134).
 
 Now that you have the environment, let's test it out! Press
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>, type "Focus Next Terminal", and press
