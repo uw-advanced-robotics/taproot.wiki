@@ -43,13 +43,10 @@ clone the respective repository instead of taproot.__
       height="500px">
 
     - Select "OK."
-5. Download the ST-Link V-2 driver
-   [here](https://drive.google.com/drive/u/1/folders/1Ndk8Q-uUtzo3sQtzOoguDAVBZSM3IKT1), unzip, and
-   run the executable to install the driver.
-6. Download
-   [ozone_jlink_jscope.zip](https://drive.google.com/drive/u/1/folders/1E9i1JBILotoFClKc6L3-m4OWuW0kiO5A)
-   in our google drive. This contains installers for Ozone, the J-Link drivers, and J-Scope (all
-   J-Link related software). Once downloaded and unzipped, run the three installers.
+5. Download and run the the [ST-Link V-2 driver](https://www.st.com/en/development-tools/stsw-link009.html)
+   installer.
+6. Download and install the J-Link driver, Ozone, and J-Scope from the
+   [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
 7. Open anaconda prompt (type "Anaconda Prompt" into the start menu to start the prompt) and run the
    following commands: <br>
     ```
