@@ -1,59 +1,63 @@
 1. Download/install the following tools:
-  - Python 3.8 or greater
+   - Python 3.8 or greater
 
-    Official download: https://www.python.org/downloads/
-  - git
-  
-    Official download: https://git-scm.com/downloads
-
-  - ARM GNU toolchain with gdb. **When the installation finishes, make sure to check "Add path to environment variable".**
-  
-    Official download: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
-  
-    Select the win32 `.exe` ending in `-win32.exe`, e.g. `gcc-arm-none-eabi-10-2020-q4-major-win32.exe`.
-  
-  - OpenOCD.
-  
-    Official download: https://github.com/xpack-dev-tools/openocd-xpack/releases/
-  
-    Select the x64 Windows version ending in `-win32-x64.zip`, e.g. `xpack-openocd-0.10.0-15-win32-x64.zip`.
-  
-    Unzip it to a known location. Then:
-    - Open _Start_ and search for "environment" to find "Edit the system environment variables"
-    - Double-click `Path` under the "User variables for &lt;Username&gt;"
-
-      <details>
-      <summary>Click to see screenshot</summary>
-       <img src="uploads/windows_path_environment_var.jpg" height="500px">
-      </details>
-    - Click "New" and paste in the absolute path to the `bin` folder you downloaded, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`
-
-      <details>
-      <summary>Click to see screenshot</summary>
-       <img src="uploads/windows_env_var_new_button.jpg" height="500px">
-      </details>
-
-      <details>
-      <summary>Click to see screenshot</summary>
-       <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
-      </details>
-    - Click "Ok" twice
-  
-  - ST-Link Driver.
-  
-    Official download: http://www.st.com/en/embedded-software/stsw-link009.html
-  
-    Google Drive mirror (currently private to ARUW): https://drive.google.com/file/d/1m4dv3zL_lruf89O9ft9EJCFlwj8BoZne/view?usp=sharing
-  
-    The "Google Drive mirror" should be preferred when possible due to ST's sign-up requirement.
-
-  - (Optional)  J-Link driver, Ozone, and J-Scope
-
-    The J-Link provides enhanced debugging capabilities, including graphing live data.
-    This software is only needed if you plan on using a J-Link for development and debugging.
-
-    [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
-
+     Official download: https://www.python.org/downloads/
+   - git
+   
+     Official download: https://git-scm.com/downloads
+ 
+   - Visual Studio Code
+   
+     Official download: https://code.visualstudio.com/download
+ 
+   - ARM GNU toolchain with gdb. **When the installation finishes, make sure to check "Add path to environment variable".**
+   
+     Official download: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+   
+     Select the win32 `.exe` ending in `-win32.exe`, e.g. `gcc-arm-none-eabi-10-2020-q4-major-win32.exe`.
+   
+   - OpenOCD.
+   
+     Official download: https://github.com/xpack-dev-tools/openocd-xpack/releases/
+   
+     Select the x64 Windows version ending in `-win32-x64.zip`, e.g. `xpack-openocd-0.10.0-15-win32-x64.zip`.
+   
+     Unzip it to a known location. Then:
+     - Open _Start_ and search for "environment" to find "Edit the system environment variables"
+     - Double-click `Path` under the "User variables for &lt;Username&gt;"
+ 
+       <details>
+       <summary>Click to see screenshot</summary>
+        <img src="uploads/windows_path_environment_var.jpg" height="500px">
+       </details>
+     - Click "New" and paste in the absolute path to the `bin` folder you downloaded, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`
+ 
+       <details>
+       <summary>Click to see screenshot</summary>
+        <img src="uploads/windows_env_var_new_button.jpg" height="500px">
+       </details>
+ 
+       <details>
+       <summary>Click to see screenshot</summary>
+        <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
+       </details>
+     - Click "Ok" twice
+   
+   - ST-Link Driver.
+   
+     Official download: http://www.st.com/en/embedded-software/stsw-link009.html
+   
+     Google Drive mirror (currently private to ARUW): https://drive.google.com/file/d/1m4dv3zL_lruf89O9ft9EJCFlwj8BoZne/view?usp=sharing
+   
+     The "Google Drive mirror" should be preferred when possible due to ST's sign-up requirement.
+ 
+   - (Optional)  J-Link driver, Ozone, and J-Scope
+ 
+     The J-Link provides enhanced debugging capabilities, including graphing live data.
+     This software is only needed if you plan on using a J-Link for development and debugging.
+ 
+     [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
+ 
 1. Open a PowerShell terminal. Create a directory to work in (for our team, we recommend `aruw-mcb-workspace`):
 
 ```
@@ -61,7 +65,6 @@ mkdir aruw-mcb-workspace
 cd aruw-mcb-workspace
 ```
 
-8. Download and install [VSCode](https://code.visualstudio.com/download).
 9. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone
    --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
     - _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
