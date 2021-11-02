@@ -1,6 +1,10 @@
 1. Download/install the following tools:
    - **Python 3.8 or greater**
 
+     Note: **Do not** use Python 3.10. Many packages lack pre-built binaries for it.
+
+     Check **Add Python 3.X to PATH**.
+
      Official download: https://www.python.org/downloads/
   
    - **git**
@@ -26,7 +30,7 @@
      Select the x64 Windows version ending in `-win32-x64.zip`, e.g. `xpack-openocd-0.10.0-15-win32-x64.zip`.
    
      Unzip it to a known location. Then:
-     - Open _Start_ and search for "environment" to find "Edit the system environment variables"
+     - Open _Start_ and search for "environment" to find "Edit the system environment variables". Click "Environment Variables...".
      - Double-click `Path` under the "User variables for &lt;Username&gt;"
  
        <details>
@@ -61,6 +65,13 @@
  
      Official download: https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack
  
+   - (Optional) **Windows Terminal**
+
+     This is entirely unnecessary, but makes it much more pleasant to use Command Prompt and/or
+     PowerShell.
+
+     Official download: https://docs.microsoft.com/en-us/windows/terminal/install
+
 1. Open a PowerShell terminal for the following steps.
 
 1. Create a directory to work in (for our team, we recommend `aruw-mcb-workspace`):
@@ -73,11 +84,11 @@
 1. Create a virtualenv for our tools.
 
    ```
-   pip3 install --user pipenv
+   pip3 install pipenv
    # Note: this is context-sensitive. Your working directory determines the config file location and name. We suggest you use a "workspace" directory.
    # Older scons version avoids error in 4.2.0: "AttributeError: 'SConsEnvironment' object has no attribute 'has_key'"
    # TODO: identify specific lbuild version
-   pipenv install scons==3.1.2 lbuild pyelftools
+   pipenv install scons==3.1.2 lbuild pyelftools pywin32
    pipenv shell
    ```
 
@@ -113,11 +124,16 @@ pipenv shell
 It should look like the following:
 
 ```
-TODO
+PS C:\Users\User> cd .\aruw-mcb-workspace\
+PS C:\Users\User\aruw-mcb-workspace> pipenv shell
+Launching subshell in virtual environment...
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\User\aruw-mcb-workspace>
 ```
 
-Note the `(aruw-mcb-workspace)` indicator before the prompt. This shows the Python "virtual environment" that is active -- this is the environment you just set up, and commands like `scons` and `lbuild` which you need for Taproot development are only available inside it.
-
+You have now reactivated the "virtual environment" we created earlier. Commands like `scons` and `lbuild` which you need for Taproot development are only available when inside it.
 
 ## VSCode setup guide
 
