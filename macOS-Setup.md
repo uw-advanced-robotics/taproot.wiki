@@ -61,6 +61,9 @@ git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git
 cd aruw-mcb/aruw-mcb-project
 ```
 
+
+_If you forget the `--recursive`, run: `git submodule update --init --recursive`._
+
 > **Temporary step: hotwire Taproot test environment to target macOS**
 >
 > Edit `taproot/modm_project_files/sim-modm/project.xml.in` to replace `hosted-linux` with `hosted-darwin`. Then run `lbuild build` in your project.

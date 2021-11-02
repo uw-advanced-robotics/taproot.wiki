@@ -1,22 +1,25 @@
 1. Download/install the following tools:
-   - Python 3.8 or greater
+   - **Python 3.8 or greater**
 
      Official download: https://www.python.org/downloads/
-   - git
+  
+   - **git**
    
      Official download: https://git-scm.com/downloads
  
-   - Visual Studio Code
+   - **Visual Studio Code**
    
      Official download: https://code.visualstudio.com/download
  
-   - ARM GNU toolchain with gdb. **When the installation finishes, make sure to check "Add path to environment variable".**
+   - **ARM GNU toolchain with gdb.**
+   
+     When the installation finishes, make sure to check "Add path to environment variable".
    
      Official download: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
    
      Select the win32 `.exe` ending in `-win32.exe`, e.g. `gcc-arm-none-eabi-10-2020-q4-major-win32.exe`.
    
-   - OpenOCD.
+   - **OpenOCD**
    
      Official download: https://github.com/xpack-dev-tools/openocd-xpack/releases/
    
@@ -43,7 +46,7 @@
        </details>
      - Click "Ok" twice
    
-   - ST-Link Driver.
+   - **ST-Link Driver**
    
      Official download: http://www.st.com/en/embedded-software/stsw-link009.html
    
@@ -51,26 +54,74 @@
    
      The "Google Drive mirror" should be preferred when possible due to ST's sign-up requirement.
  
-   - (Optional)  J-Link driver, Ozone, and J-Scope
+   - (Optional)  **J-Link driver, Ozone, and J-Scope**
  
      The J-Link provides enhanced debugging capabilities, including graphing live data.
      This software is only needed if you plan on using a J-Link for development and debugging.
  
-     [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
+     Official download: https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack
  
-1. Open a PowerShell terminal. Create a directory to work in (for our team, we recommend `aruw-mcb-workspace`):
+1. Open a PowerShell terminal for the following steps.
+
+1. Create a directory to work in (for our team, we recommend `aruw-mcb-workspace`):
+
+   ```
+   mkdir aruw-mcb-workspace
+   cd aruw-mcb-workspace
+   ```
+
+1. Create a virtualenv for our tools.
+
+   ```
+   pip3 install --user pipenv
+   # Note: this is context-sensitive. Your working directory determines the config file location and name. We suggest you use a "workspace" directory.
+   # Older scons version avoids error in 4.2.0: "AttributeError: 'SConsEnvironment' object has no attribute 'has_key'"
+   # TODO: identify specific lbuild version
+   pipenv install scons==3.1.2 lbuild pyelftools
+   pipenv shell
+   ```
+
+1. Clone the project you're working in. `aruw-mcb` below is ARUW's controls code;
+   `taproot-template-project`, `taproot-examples`, and other Taproot-based projects should also
+   work.
+
+   ```
+   git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git
+   cd aruw-mcb/aruw-mcb-project
+   ```
+
+   _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
+
+1. Verify that the project builds:
+
+   ```
+   scons build
+   scons run-tests
+   ```
+
+## Returning to your workspace environment
+
+To be able to build Taproot projects, you will need to do the below **every time** you open a new terminal.
 
 ```
-mkdir aruw-mcb-workspace
-cd aruw-mcb-workspace
+# enter your workspace directory, with the name you chose originally
+cd ~/aruw-mcb-workspace
+# start a shell for this workspace
+pipenv shell
 ```
 
-9. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone
-   --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
-    - _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
-10. Restart your computer to insure all installs have been updated.
+It should look like the following:
+
+```
+TODO
+```
+
+Note the `(aruw-mcb-workspace)` indicator before the prompt. This shows the Python "virtual environment" that is active -- this is the environment you just set up, and commands like `scons` and `lbuild` which you need for Taproot development are only available inside it.
+
 
 ## VSCode setup guide
+
+TODO. Not updated.
 
 1. Open the `taproot` folder in VSCode. The first time you try to open this folder, you can start
    VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". 
