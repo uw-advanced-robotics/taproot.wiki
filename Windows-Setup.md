@@ -1,61 +1,66 @@
-This setup is depreciated because our unit testing environment must run on a Linux based OS.
-However, this guide is still complete and will allow you to develop and deploy to the MCB.
+1. Download/install the following tools:
+  - Python 3.8 or greater
 
-__**Note:** this guide assumes your are cloning and working with the taproot repository but the
-guide is generic enough to be used with [aruw-mcb](https://gitlab.com/aruw/controls/aruw-mcb),
-[taproot-template-project](https://gitlab.com/aruw/controls/taproot-template-project),
-[taproot-examples](https://gitlab.com/aruw/controls/taproot-examples), or
-[aruw-edu](https://gitlab.com/aruw/controls/aruw-edu). To use this guide with any of these projects,
-clone the respective repository instead of taproot.__
+    Official download: https://www.python.org/downloads/
+  - git
+  
+    Official download: https://git-scm.com/downloads
 
-1. Download
-   [arm-gcc-toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
-   When you open downloads page, you will see a number of installers. Choose the .zip version of
-   newest toolchain release. Extract the contents of the downloaded file to a permanent location of
-   your choice.
-2. Download the latest version of [openocd](https://gnutoolchains.com/arm-eabi/openocd/). Download
-   the newest version of the software and extract the files to a permanent location. The downloaded
-   file is of type `.7zip`, so you will need a way to extract 7zip files, either by installing the
-   7zip extractor or by using an online unzipper.
-3. Download and install [anaconda](https://www.anaconda.com/distribution/). During installation of
-   Anaconda, make sure to check the 'Add to PATH' box.
-4. Add the path of the `/bin` directories of OpenOCD and the GNU Toolchain to your PATH environment
-   variable.
-    - In your Start menu, search for "environment" and select "Edit the system environment
-      variables."
+  - ARM GNU toolchain with gdb. **When the installation finishes, make sure to check "Add path to environment variable".**
+  
+    Official download: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+  
+    Select the win32 `.exe` ending in `-win32.exe`, e.g. `gcc-arm-none-eabi-10-2020-q4-major-win32.exe`.
+  
+  - OpenOCD.
+  
+    Official download: https://github.com/xpack-dev-tools/openocd-xpack/releases/
+  
+    Select the x64 Windows version ending in `-win32-x64.zip`, e.g. `xpack-openocd-0.10.0-15-win32-x64.zip`.
+  
+    Unzip it to a known location. Then:
+    - Open _Start_ and search for "environment" to find "Edit the system environment variables"
+    - Double-click `Path` under the "User variables for &lt;Username&gt;"
 
-    - In the "User variables for _{your username here}_", where _{your username here}_ is a
-      placeholder for your actual name. Double click on "Path."<br><br>
-      <img
-      src="https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/uploads/49592ade19d3a60bb0377d1ae54fd3e6/EnvironmentVarsMain.jpg"
-      height="500px">
+      <details>
+      <summary>Click to see screenshot</summary>
+       <img src="uploads/windows_path_environment_var.jpg" height="500px">
+      </details>
+    - Click "New" and paste in the absolute path to the `bin` folder you downloaded, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`
 
-    - In "Edit environment variable," click "New."<br><br>
-      <img
-      src="https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/uploads/8979edf979083ace722dba00883ad153/EnvironmentVarsPathVar.jpg"
-      height="500px">
+      <details>
+      <summary>Click to see screenshot</summary>
+       <img src="uploads/windows_env_var_new_button.jpg" height="500px">
+      </details>
 
-    - Add the absolute path of the `/bin` directory of one of the tools listed above to the box that
-      shows up after you click "New". Repeat this process for all of the necessary paths listed
-      above.<br><br>
-      <img
-      src="https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/uploads/171f2c159ee4a765680aa7222627a7ec/EnvironmentVarsPathAddition.jpg"
-      height="500px">
+      <details>
+      <summary>Click to see screenshot</summary>
+       <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
+      </details>
+    - Click "Ok" twice
+  
+  - ST-Link Driver.
+  
+    Official download: http://www.st.com/en/embedded-software/stsw-link009.html
+  
+    Google Drive mirror (currently private to ARUW): https://drive.google.com/file/d/1m4dv3zL_lruf89O9ft9EJCFlwj8BoZne/view?usp=sharing
+  
+    The "Google Drive mirror" should be preferred when possible due to ST's sign-up requirement.
 
-    - Select "OK."
-5. Download and run the the [ST-Link V-2 driver](https://www.st.com/en/development-tools/stsw-link009.html)
-   installer.
-6. Download and install the J-Link driver, Ozone, and J-Scope from the
-   [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
-   This is only needed if you plan on using a J-Link for development and debugging.
-7. Open anaconda prompt (type "Anaconda Prompt" into the start menu to start the prompt) and run the
-   following commands: <br>
-    ```
-    conda create --name modm python=3 pip
-    activate modm
-    conda install -c conda-forge git pywin32
-    pip install jinja2 scons future pyelftools lbuild
-    ```
+  - (Optional)  J-Link driver, Ozone, and J-Scope
+
+    The J-Link provides enhanced debugging capabilities, including graphing live data.
+    This software is only needed if you plan on using a J-Link for development and debugging.
+
+    [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
+
+1. Open a PowerShell terminal. Create a directory to work in (for our team, we recommend `aruw-mcb-workspace`):
+
+```
+mkdir aruw-mcb-workspace
+cd aruw-mcb-workspace
+```
+
 8. Download and install [VSCode](https://code.visualstudio.com/download).
 9. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone
    --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
