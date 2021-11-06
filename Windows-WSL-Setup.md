@@ -1,14 +1,6 @@
-This guide for WSL works but has not been as rigorously tested as the Windows guide. This setup
-utilizes Windows WSL, Ubuntu 18.04 LTS, thus allowing you to run Linux based unit tests. Since this
-is not fully supported, you will need to manually deploy to the MCB via OpenOCD or Ozone. If you are
-using this setup, check with a team lead for help with deploying.
-
-__**Note:** this guide assumes your are cloning and working with the taproot repository but the
-guide is generic enough to be used with [aruw-mcb](https://gitlab.com/aruw/controls/aruw-mcb),
-[taproot-template-project](https://gitlab.com/aruw/controls/taproot-template-project),
-[taproot-examples](https://gitlab.com/aruw/controls/taproot-examples), or
-[aruw-edu](https://gitlab.com/aruw/controls/aruw-edu). To use this guide with any of these projects,
-clone the respective repository instead of taproot.__
+**This guide is deprecated and no longer supported.** We recommend either installing natively on
+Windows without WSL, or using the Docker container if you do not require the ability to deploy
+to a robot.
 
 1. Enable WSL for Windows. The majority of this guide comes from
    [here](https://www.windowscentral.com/install-windows-subsystem-linux-windows-10).

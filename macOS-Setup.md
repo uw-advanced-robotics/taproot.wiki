@@ -54,27 +54,9 @@ pipenv install scons==3.1.2 lbuild pyelftools
 pipenv shell
 ```
 
-Clone the project you're working in. `aruw-mcb` below is ARUW's controls code; `taproot-template-project`, `taproot-examples`, and other Taproot-based projects should also work.
-
-```
-git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git
-cd aruw-mcb/aruw-mcb-project
-```
-
-
-_If you forget the `--recursive`, run: `git submodule update --init --recursive`._
-
-> **Temporary step: hotwire Taproot test environment to target macOS**
->
-> Edit `taproot/modm_project_files/sim-modm/project.xml.in` to replace `hosted-linux` with `hosted-darwin`. Then run `lbuild build` in your project.
->
-> It will make a handful of small changes to files in your project. Keep these around locally, but _do not_ commit them to your git repository. You can freely reset this or 
-
-Verify that the project builds:
-```
-scons build
-scons run-tests
-```
+Visit the README of the repo you are working in to find next steps. You'll want to:
+- Clone your repository
+- Build the project and run the tests to confirm your environment is set up correctly
 
 ## Returning to your workspace environment
 

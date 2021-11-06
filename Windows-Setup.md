@@ -92,23 +92,10 @@
    pipenv shell
    ```
 
-1. Clone the project you're working in. `aruw-mcb` below is ARUW's controls code;
-   `taproot-template-project`, `taproot-examples`, and other Taproot-based projects should also
-   work.
 
-   ```
-   git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git
-   cd aruw-mcb/aruw-mcb-project
-   ```
-
-   _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
-
-1. Verify that the project builds:
-
-   ```
-   scons build
-   scons run-tests
-   ```
+1. Visit the README of the repo you are working in to find next steps. You'll want to:
+   - Clone your repository
+   - Build the project and run the tests to confirm your environment is set up correctly
 
 ## Returning to your workspace environment
 
@@ -133,7 +120,8 @@ Copyright (C) Microsoft Corporation. All rights reserved.
 PS C:\Users\User\aruw-mcb-workspace>
 ```
 
-You have now reactivated the "virtual environment" we created earlier. Commands like `scons` and `lbuild` which you need for Taproot development are only available when inside it.
+You have now reactivated the "virtual environment" we created earlier. Commands like `scons` and
+`lbuild` which you need for Taproot development are only available when inside it.
 
 ## VSCode setup guide
 
