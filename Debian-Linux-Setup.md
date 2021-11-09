@@ -1,5 +1,5 @@
-We strongly recommend Ubuntu 20.04 LTS. It also should work on Ubuntu 18.04 and other Debian-based
-distributions.
+We strongly recommend Ubuntu 20.04 LTS. It also should work with other recent Debian-based
+distributions. Older Ubuntu versions are likely to _not_ work due to missing modern gcc/g++.
 
 1. Run the following commands in a terminal:
     ```
@@ -20,18 +20,30 @@ distributions.
 
    ```
    echo  'export PATH="path/to/gcc-arm-none-eabi/bin:$HOME/.local/bin:$PATH:$PATH"' >> ~/.bashrc
-   ```
-
-1. If running on Ubuntu 18.04 LTS, an additional step must be taken to ensure Python 3 is used.
-   Run the following command:
-   ```
-   echo 'alias scons="/usr/bin/env python3 $(which scons)"' >> ~/.bashrc
    source ~/.bashrc
    ```
 
-1. Download and compile the latest version of openocd (`apt-get install openocd` is insufficient).
+1. Choose a directory to store your source code. `repos` is a good choice:
 
-   Run the following commands:
+   ```
+   mkdir repos
+   cd repos
+   ```
+
+1. Build and install googletest:
+
+   ```
+   git clone --branch release-1.10.0 https://github.com/google/googletest.git
+   cd googletest
+   mkdir build
+   cd build
+   cmake ../
+   make
+   sudo make install
+   cd ../../
+   ```
+
+1. Download and compile the latest version of openocd (`apt-get install openocd` is insufficient).
 
    ```
    git clone https://github.com/ntfreak/openocd.git
@@ -40,11 +52,13 @@ distributions.
    ./configure
    make
    sudo make  install
+   cd ../
    ```
 
 1. Install the ST-Link V2 driver. This is done through the terminal. The following instructions
    were taken and partially modified from [this
    site](https://freeelectron.ro/installing-st-link-v2-to-flash-stm32-targets-on-linux/).
+
    ```
    sudo apt-get install git make cmake libusb-1.0-0-dev
    sudo apt-get install gcc build-essential
@@ -58,6 +72,7 @@ distributions.
    cd ..
    sudo cp config/udev/rules.d/49-stlinkv* /etc/udev/rules.d/ 
    sudo udevadm control --reload
+   cd ..
    ```
 
 1. Download and install [VSCode](https://code.visualstudio.com/download).
