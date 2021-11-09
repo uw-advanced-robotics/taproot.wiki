@@ -2,9 +2,11 @@ Download/install the following tools:
 
 - **Python 3.8 or greater**
 
-  Note: **Do not** use Python 3.10. Many packages lack pre-built binaries for it.
+  Notes:
+  - **Do not** use Python 3.10. Many packages lack pre-built binaries for it.
+  - **Do not** use the Python installation that comes with Windows. Install Python fresh.
 
-  Check **Add Python 3.X to PATH**.
+  Check **Add Python 3.X to PATH** in the installer.
 
   Official download: https://www.python.org/downloads/
 
