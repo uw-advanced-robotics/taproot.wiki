@@ -50,6 +50,7 @@ Run the following:
 cd my-project-repo/taproot
 git checkout develop
 git pull
+git submodule update --init --recursive
 cd ..
 
 # Mark the version change to be committed
@@ -63,8 +64,8 @@ rm -r ./taproot
 pipenv run lbuild build
 
 # Commit the result
-git add .
-git commit -m "Re-generated Taproot"
+git add taproot
+git commit -m "Regenerate Taproot"
 ```
 
 ## Fixing the breakage
