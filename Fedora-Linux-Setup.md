@@ -1,7 +1,7 @@
 # Fedora Linux Setup
 
 1. Install system dependencies as follows:
-    ```
+    ```sh
     sudo dnf install python pip scons git doxygen make automake gcc gcc-c++ stlink \ 
                 openocd kernel-devel boost-devel python3-virtualenv \
                 arm-none-eabi-gcc-cs arm-none-eabi-gcc-cs-c++
@@ -10,14 +10,14 @@
 
 1. Choose a directory to store your source code. `repos` is a good choice:
 
-   ```
+   ```sh
    mkdir repos
    cd repos
    ```
 
 1. Build and install googletest:
 
-   ```
+   ```sh
    git clone --branch release-1.10.0 https://github.com/google/googletest.git
    cd googletest
    mkdir build

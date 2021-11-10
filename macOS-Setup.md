@@ -2,14 +2,14 @@ The below instructions have been tested on macOS Catalina 10.15.7 on an x86 proc
 
 1. Install Homebrew:
 
-   ```
+   ```sh
    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    brew update
    ```
 
 1. Install various system-level dependencies:
 
-   ```
+   ```sh
    # install general tools
    brew install python3 git
 
@@ -24,14 +24,14 @@ The below instructions have been tested on macOS Catalina 10.15.7 on an x86 proc
 
 1. Choose a directory to store your source code. `repos` is a good choice:
 
-   ```
+   ```sh
    mkdir repos
    cd repos
    ```
 
 1. Build and install googletest:
 
-   ```
+   ```sh
    git clone --branch release-1.10.0 https://github.com/google/googletest.git
    cd googletest
    mkdir build

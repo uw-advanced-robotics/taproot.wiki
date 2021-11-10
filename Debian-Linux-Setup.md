@@ -2,7 +2,7 @@ We strongly recommend Ubuntu 20.04 LTS. It also should work with other recent De
 distributions. Older Ubuntu versions are likely to _not_ work due to missing modern gcc/g++.
 
 1. Run the following commands in a terminal:
-    ```
+    ```sh
     sudo apt-get install python3 python3-pip scons git openocd gcc build-essential libboost-all-dev
     sudo apt-get --no-install-recommends install doxygen
     ```
@@ -18,21 +18,21 @@ distributions. Older Ubuntu versions are likely to _not_ work due to missing mod
    toolchain, e.g. `/home/foo/gcc-arm-none-eabi-10-2020-q4-major`. Don't forget the `/bin` on the
    end!
 
-   ```
-   echo  'export PATH="path/to/gcc-arm-none-eabi/bin:$HOME/.local/bin:$PATH:$PATH"' >> ~/.bashrc
+   ```sh
+   echo 'export PATH="path/to/gcc-arm-none-eabi/bin:$HOME/.local/bin:$PATH:$PATH"' >> ~/.bashrc
    source ~/.bashrc
    ```
 
 1. Choose a directory to store your source code. `repos` is a good choice:
 
-   ```
+   ```sh
    mkdir repos
    cd repos
    ```
 
 1. Build and install googletest:
 
-   ```
+   ```sh
    git clone --branch release-1.10.0 https://github.com/google/googletest.git
    cd googletest
    mkdir build
@@ -45,7 +45,7 @@ distributions. Older Ubuntu versions are likely to _not_ work due to missing mod
 
 1. Download and compile the latest version of openocd (`apt-get install openocd` is insufficient).
 
-   ```
+   ```sh
    git clone https://github.com/ntfreak/openocd.git
    cd openocd
    ./bootstrap
@@ -59,7 +59,7 @@ distributions. Older Ubuntu versions are likely to _not_ work due to missing mod
    were taken and partially modified from [this
    site](https://freeelectron.ro/installing-st-link-v2-to-flash-stm32-targets-on-linux/).
 
-   ```
+   ```sh
    sudo apt-get install git make cmake libusb-1.0-0-dev
    sudo apt-get install gcc build-essential
    git clone https://github.com/texane/stlink
