@@ -1,4 +1,4 @@
- Taproot library is constantly evolving, and we recommend occasionally upgrading to more recent
+Taproot library is constantly evolving, and we recommend occasionally upgrading to more recent
 versions to keep up with new features and improvements. This is good to do during development but
 likely best avoided immediately preceding a competition!
 
@@ -49,7 +49,7 @@ top-level repository folder, and `my-project` is the subfolder.
 
 Run the following:
 
-```
+```sh
 # Bump the submodule referenced version
 cd my-project-repo/taproot
 git checkout develop

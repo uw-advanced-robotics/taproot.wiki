@@ -1,4 +1,4 @@
-We strongly recommend Ubuntu 20.04 LTS. It also should work with other recent Debian-based
+We strongly recommend Ubuntu 20.04 LTS. This guide should also work with other recent Debian-based
 distributions. Older Ubuntu versions are likely to _not_ work due to missing modern gcc/g++.
 
 1. Run the following commands in a terminal:
