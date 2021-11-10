@@ -11,6 +11,10 @@ These should be done from a clean workspace and in individual commits.
 
 ## Before you begin
 
+**Note: this process _requires_ a Linux or macOS host. Running lbuild on Windows will produce
+incorrect path separators (backslashes) for non-Windows hosts. See [here](https://gitlab.com/aruw/controls/taproot/-/issues/110)
+for tracking a fix. In the mean time, the Docker container or WSL will work fine.**
+
 Ensure you have a **clean** working tree. This means:
 
 - All changes committed
