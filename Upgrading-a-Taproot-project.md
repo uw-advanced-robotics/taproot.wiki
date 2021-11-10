@@ -1,4 +1,4 @@
-Taproot library is constantly evolving, and we recommend occasionally upgrading to more recent
+The Taproot library is constantly evolving, and we recommend occasionally upgrading to more recent
 versions to keep up with new features and improvements. This is good to do during development but
 likely best avoided immediately preceding a competition!
 

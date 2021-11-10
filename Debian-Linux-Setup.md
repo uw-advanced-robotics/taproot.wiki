@@ -6,6 +6,7 @@ distributions. Older Ubuntu versions are likely to _not_ work due to missing mod
     sudo apt-get install python3 python3-pip scons git openocd gcc build-essential libboost-all-dev
     sudo apt-get --no-install-recommends install doxygen
     ```
+
 1. Download the latest version of the `arm-none-eabi` toolchain from [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
 
   You want the file ending in `-x86_64-linux.tar.bz2`. Extract the file with the Archive Manager GUI
@@ -23,7 +24,7 @@ distributions. Older Ubuntu versions are likely to _not_ work due to missing mod
    source ~/.bashrc
    ```
 
-1. Choose a directory to store your source code. `repos` is a good choice:
+1. Choose or create a directory to store your source code. `repos` is a good name choice:
 
    ```sh
    mkdir repos
