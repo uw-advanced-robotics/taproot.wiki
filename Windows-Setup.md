@@ -32,26 +32,8 @@ Download/install the following tools:
 
   Select the x64 Windows version ending in `-win32-x64.zip`, e.g. `xpack-openocd-0.10.0-15-win32-x64.zip`.
 
-  Unzip it to a known location. Then:
-  - Open _Start_ and search for "environment" to find "Edit the system environment variables". Click "Environment Variables...".
-  - Double-click `Path` under the "User variables for &lt;Username&gt;"
-
-    <details>
-    <summary>Click to see screenshot</summary>
-    <img src="uploads/windows_path_environment_var.jpg" height="500px">
-    </details>
-  - Click "New" and paste in the absolute path to the `bin` folder you downloaded, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`
-
-    <details>
-    <summary>Click to see screenshot</summary>
-    <img src="uploads/windows_env_var_new_button.jpg" height="500px">
-    </details>
-
-    <details>
-    <summary>Click to see screenshot</summary>
-    <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
-    </details>
-  - Click "Ok" twice
+  Unzip it to a known location and [follow the instructions below](#appendix-adding-directories-to-your-path)
+  to add the `bin` directory to your PATH. The full path should look like `C:\tools\xpack-openocd-0.10.0-15\bin`. 
 
 - **ST-Link Driver**
 
@@ -60,6 +42,24 @@ Download/install the following tools:
   Google Drive mirror (currently private to ARUW): https://drive.google.com/file/d/1m4dv3zL_lruf89O9ft9EJCFlwj8BoZne/view?usp=sharing
 
   The "Google Drive mirror" should be preferred when possible due to ST's sign-up requirement.
+
+- **gcc and g++ compilers**
+
+  Official download: https://winlibs.com/
+
+  Download the latest "UCRT" Win64 version as a ZIP file.
+
+  Unzip it to a known location and [follow the instructions below](#appendix-adding-directories-to-your-path)
+  to add the `mingw64/bin` directory to your PATH. The full path should look like
+  `C:\tools\winlibs-x86_64-posix-seh-gcc-11.2.0-llvm-13.0.0-mingw-w64ucrt-9.0.0-r2\mingw64\bin`. 
+
+- **googletest library**
+
+  Download (custom build): https://github.com/uw-advanced-robotics/googletest-gcc-windows-builds/releases
+
+  Download the latest release.
+
+  Unzip it to a known location and then double-click `install.bat` in the root folder.
 
 - (Optional)  **J-Link driver, Ozone, and J-Scope**
 
@@ -81,3 +81,33 @@ within Windows Terminal).
 Visit the README of the repo you are working in to find next steps. You'll want to:
 - Clone your repository
 - Build the project and run the tests to confirm your environment is set up correctly
+
+## Appendix: Adding directories to your PATH
+
+Commands run in the terminal use an "environment variable" called `PATH` to find runnable programs.
+Most installers will automatically add their programs to PATH, but some of our tools don't have
+installers, so we have to do it by hand.
+
+To add one or more directories to `PATH`:
+  - Open _Start_ and search for "environment" to find "Edit the system environment variables". Click
+    "Environment Variables...".
+  - Double-click `Path` under the "User variables for &lt;Username&gt;"
+
+    <details>
+    <summary>Click to see screenshot</summary>
+    <img src="uploads/windows_path_environment_var.jpg" height="500px">
+    </details>
+  - Click "New" and paste in the absolute path to the folder you want to add. Usually, it's a path
+    to a folder called `bin`, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`. You can do this for
+    multiple paths.
+
+    <details>
+    <summary>Click to see screenshot</summary>
+    <img src="uploads/windows_env_var_new_button.jpg" height="500px">
+    </details>
+
+    <details>
+    <summary>Click to see screenshot</summary>
+    <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
+    </details>
+  - Click "Ok" twice
