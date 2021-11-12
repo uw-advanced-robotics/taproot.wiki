@@ -7,7 +7,10 @@ The below instructions have been tested on macOS Catalina 10.15.7 on an x86 proc
    brew update
    ```
 
-1. Install various system-level dependencies:
+1. Install various system-level dependencies.
+
+   Note that you may need to upgrade your system using the `softwareupdate` command or install xcode
+   if some of the below installations fail. 
 
    ```sh
    # install general tools
