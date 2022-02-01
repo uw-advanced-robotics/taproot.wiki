@@ -53,6 +53,19 @@ Download/install the following tools:
   to add the `mingw64/bin` directory to your PATH. The full path should look like
   `C:\tools\winlibs-x86_64-posix-seh-gcc-11.2.0-llvm-13.0.0-mingw-w64ucrt-9.0.0-r2\mingw64\bin`. 
 
+  - **ClangFormat version 10**
+
+     By default, there is a ClangFormat executable that comes with the gcc/g++ compiler listed above, but this
+     executable is a newer version than what we want (currently it is version 13.0.0). Since there is not direct
+     support for this version of ClangFormat on Linux, you must install an older version of ClangFormat as a Windows
+     user.
+
+     - Navigate to `C:\mingw64\bin` and rename `clang-format.exe` to `clang-format-13.exe`.
+
+     - Download [`clang-format.exe`](https://drive.google.com/file/d/1iPyqSWEANHj8tusTIXXuoZav9u0P4Cs1/view?usp=sharing), a ClangFormat executable that is version 10.
+
+     - Move `clang-format.exe` to `C:\mingw64\bin`.
+
 - **googletest library**
 
   Download (custom build): https://github.com/uw-advanced-robotics/googletest-gcc-windows-builds/releases

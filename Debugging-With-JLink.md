@@ -34,8 +34,10 @@ Cortex-Debug extension are available.
 
 ## Setup
 
-If you have not done so already, download and install the software. See the [main repo's
-readme](https://gitlab.com/aruw/controls/taproot/-/blob/develop/README.md)
+If you have not done so already, download and install the software. You will need to install the
+[J-Link Software and Documentation
+Pack](https://www.segger.com/downloads/jlink/?#J-LinkSoftwareAndDocumentationPack). Please **do
+not** download the beta version. Once downloaded, run the installer.
 
 In the repository's [project folder](Definitions#vscode-project-folder) you are working in, build
 the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> +
