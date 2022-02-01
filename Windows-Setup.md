@@ -62,7 +62,8 @@ Download/install the following tools:
 
      - Navigate to `C:\mingw64\bin` and rename `clang-format.exe` to `clang-format-13.exe`.
 
-     - Download [`clang-format.exe`](https://drive.google.com/file/d/1iPyqSWEANHj8tusTIXXuoZav9u0P4Cs1/view?usp=sharing), a ClangFormat executable that is version 10.
+     - Download [`clang-format.exe`](https://drive.google.com/file/d/1iPyqSWEANHj8tusTIXXuoZav9u0P4Cs1/view?usp=sharing),
+       a ClangFormat executable that is version 10.
 
      - Move `clang-format.exe` to `C:\mingw64\bin`.
 
