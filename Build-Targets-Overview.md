@@ -17,16 +17,16 @@ All paths referenced below will assume your current working directory is in `<yo
 
 ## Hosted Target
 
-The hosted target is defined [here](/Miscellaneous-and-Brainstorming/Definitions#hosted-target).
-Please read this definition before reading the next section. In the codebase, when the hosted target
-is enabled, the macro `PLATFORM_HOSTED` is defined.
+The hosted target is defined [here](Definitions#hosted-target). Please read this definition before
+reading the next section. In the codebase, when the hosted target is enabled, the macro
+`PLATFORM_HOSTED` is defined.
 
 ### "Simulated MCB" Environment
 
 The simulated MCB environment runs the main MCB code on the hosted target (i.e. `main` is run). The
 simulator also encompasses any periphery programs used to fake
-[GPIO](/Miscellaneous-and-Brainstorming/Definitions#general-purpose-input/output-pin-(gpio)) devices
-that communicate with the MCB. This is (currently) independent of any simulation CV does.
+[GPIO](Definitions#general-purpose-input/output-pin-(gpio)) devices that communicate with the MCB.
+This is (currently) independent of any simulation CV does.
 
 ### Unit Test Environment
 

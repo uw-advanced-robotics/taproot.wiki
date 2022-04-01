@@ -93,9 +93,9 @@ documentation](https://aruw.gitlab.io/controls/taproot/api/classtap_1_1control_1
 ## Command Mapper
 
 The **command mapper** is used to schedule commands based on the state of the
-[remote](/Miscellaneous-and-Brainstorming/Definitions#Remote). A remote mapping and associated
-command can be added to the mapper. When the remote mapping's preconditions are met (e.g.,
-particular buttons are pressed), the command is scheduled.
+[remote](Definitions#Remote). A remote mapping and associated command can be added to the mapper.
+When the remote mapping's preconditions are met (e.g., particular buttons are pressed), the command
+is scheduled.
 
 Currently the following types of remote maps are supported:
 
@@ -178,7 +178,7 @@ Now suppose we want to be able to command the wrist to extend and then have the 
 once the wrist is finished extending. To give you some idea of what the command should do, refer to
 the clip below:
 
-<img src="/uploads/engineer_grabbing.gif" width="200px">
+<img src="./uploads/engineer_grabbing.gif" width="200px">
 
 One option is to create a command (**not** a comprised command) that handles the logic for
 interacting with the wrist and grabber subsystem directly. While this would work, it would mean we

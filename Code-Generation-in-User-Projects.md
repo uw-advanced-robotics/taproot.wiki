@@ -18,4 +18,4 @@ example of this configuration in practice.
 
 <!-- ARUW members: source is this presentation -- https://docs.google.com/presentation/d/1lwIkYHm3XM6PEP7P3M8ILbSRlELJpB7PG2VyIfYaZXo/edit#slide=id.ge60228f307_0_36 -->
 
-<img src="/uploads/taproot_generation_overview.png" alt="lbuild converting the lbuild submodule into generated code, to be used by user code" width=700>
+<img src="uploads/taproot_generation_overview.png" alt="lbuild converting the lbuild submodule into generated code, to be used by user code" width=700>

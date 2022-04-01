@@ -42,7 +42,7 @@ via CAN. Motor controllers are identified by their unique ID.
 This board runs the custom firmware which we write. It receives input from sensors, the remote, and
 other auxiliary devices, and controls motors and actuators.
 
-<img src="/uploads/robomaster_type_a_board.PNG" alt="mcb" height=300px>
+<img src="./uploads/robomaster_type_a_board.PNG" alt="mcb" height=300px>
 
 ### Remote
 
@@ -52,7 +52,7 @@ receiver that is connected to the MCB. There are two joysticks and two switches 
 the RoboMaster remote driver installed allows for mouse and keyboard controls to be piped through
 the remote and to the receiver and subsequently the MCB.
 
-<img src="/uploads/remote_image.jpg" alt="remote" height=300px>
+<img src="./uploads/remote_image.jpg" alt="remote" height=300px>
 
 ### modm
 > modm (pronounced like dial-up "modem") is a toolbox for building custom C++17 libraries tailored

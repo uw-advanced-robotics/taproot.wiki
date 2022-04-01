@@ -64,11 +64,10 @@ constructor, certain drivers are passed `this` on construction. Why this is done
 You can also see that when in simulation mode, mock classes replace the actual driver instances.
 More detail on mock drivers is below as well. While these drivers are meant to be singletons, they
 are not declared `static`. This means we can avoid the difficulties of static global variables,
-which are very cumbersome to work with while writing [unit
-tests](/Miscellaneous-and-Brainstorming/Definitions#unit-tests). Instead we store a single instance
-of the `Drivers` class in `DriversSingleton.cpp` which is used while running on hardware. The
-`DriversSingleton` class is the only place in the non-simulation environment that can declare an
-instance of the `Drivers` class. This file defined as follows:
+which are very cumbersome to work with while writing [unit tests](Definitions#unit-tests). Instead
+we store a single instance of the `Drivers` class in `DriversSingleton.cpp` which is used while
+running on hardware. The `DriversSingleton` class is the only place in the non-simulation
+environment that can declare an instance of the `Drivers` class. This file defined as follows:
 
 ```cpp
 class DriversSingleton
@@ -89,8 +88,7 @@ any drivers, subsystems, or commands.
 
 Driver classes which depend on other drivers are passed a this pointer so they can reference their
 "sibling" objects. The `Can` class, for example, does not depend on any other drivers. Instead it
-interacts with [modm](/Miscellaneous-and-Brainstorming/Definitions#modm)
-[HALs](/Miscellaneous-and-Brainstorming/Definitions#hardware-abstraction-layer-hal).
+interacts with [modm](Definitions#modm) [HALs](Definitions#hardware-abstraction-layer-hal).
 
 The `DjiMotorTxHandler`, on the other hand, does rely on other drivers. Instead of using the
 `Drivers` class globally, for unit testing it is necessary to pass in a particular instance of the

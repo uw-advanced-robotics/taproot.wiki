@@ -2,8 +2,7 @@ This is a brief guide on the directory layout of `taproot`.
 
 ## .`gitlab`
 
-Contains the [CI](/Miscellaneous-and-Brainstorming/Definitions#continuous-integration-ci) Docker
-image and build tools.
+Contains the [CI](Definitions#continuous-integration-ci) Docker image and build tools.
 
 ## `.vscode`
 

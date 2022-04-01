@@ -57,11 +57,11 @@ that all tests passed.
 Following the above instructions again _will_ work, but is not the most efficient way to reopen the
 container. Instead, from a new vscode window, select it from the "recent" menu:
 
-<img src="/uploads/reopen_dev_container_from_recent.png" width="250px">
+<img src="uploads/reopen_dev_container_from_recent.png" width="250px">
 
 Alternately, you can do so via the "Remote Explorer" pane:
 
-<img src="/uploads/reopen_dev_container_from_pane.png" width="250px">
+<img src="uploads/reopen_dev_container_from_pane.png" width="250px">
 
 ## Optional: prevent Docker Desktop from running on startup
 
