@@ -1,8 +1,3 @@
-<!---
-This file is only included in the Github wiki renderer, and does _not_ generate a footer
-on Gitlab's Wiki renderer.
--->
-
 Looking for something else or would like to contribute to the wiki?
 
 This wiki is a readonly mirror of our

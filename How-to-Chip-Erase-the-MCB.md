@@ -8,8 +8,8 @@ how this is done.
    install instructions.
 2. Open up ST-Link Utility. With the MCB connected via and ST-Link, select "Connect to the target"
    (see the image below). <br><br>
-   <img src="/uploads/st_link_utility_1.png" alt="st link utility connect to the target" width=700>
+   <img src="uploads/st_link_utility_1.png" alt="st link utility connect to the target" width=700>
    <br> 
 3. Once connected, select "Full chip erase," as seen below. Select "OK" to the popup that comes up.
    It should take a few seconds for the erase to be completed. <br><br>
-   <img src="/uploads/st_link_utility_2.PNG" alt="st link utility chip erase" width=700>
+   <img src="uploads/st_link_utility_2.PNG" alt="st link utility chip erase" width=700>

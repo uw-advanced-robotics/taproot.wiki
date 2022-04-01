@@ -6,9 +6,9 @@ Before reading this guide, be sure to check out the section on the [drivers
 architecture](Drivers-Architecture). For many unit tests you write you will have to interact with
 the drivers class, so it is important that you generally understand how the drivers are designed
 before writing unit tests. In case you are unfamiliar with the different build targets present in
-our codebase, refer to the section on [build targets overview](/Architecture-Design/Build-Targets-Overview.md). 
-We have a special build target for unit tests that you can read more in the build targets overview.
-Also, I highly recommend reading through [Embedded C/C++ Unit Testing
+our codebase, refer to the section on [build targets overview](Build-Targets-Overview). We have a
+special build target for unit tests that you can read more in the build targets overview. Also, I
+highly recommend reading through [Embedded C/C++ Unit Testing
 Basics](https://interrupt.memfault.com/blog/unit-testing-basics). This is an interesting read that
 covers some challenges with writing unit tests for embedded systems. It also goes over some basic
 unit test related definitions that you should be familiar with.
@@ -36,8 +36,7 @@ _should_ never happen) to ensure your code works as expected in every possible s
 Our unit test framework is built using the GoogleTest and GoogleMock libraries. These libraries
 provide us with ways to handle simple assertions of equality up to more complex testing with mock
 and fake classes. We [statically link](https://en.wikipedia.org/wiki/Static_library) these libraries
-with our code when running on the the [hosted
-target](/Miscellaneous-and-Brainstorming/Definitions#Hosted-Target).
+with our code when running on the the [hosted target](Definitions#Hosted-Target).
 
 ### Disclaimer: This is not a complete guide on "how to use GoogleTest/GoogleMock"
 

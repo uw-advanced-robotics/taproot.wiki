@@ -20,14 +20,13 @@ for the operating system you have and follow the steps to install the ST-Link V2
 Let us start by plugging in the ST-Link to the MCB. An image with the JTAG port boxed on the MCB is
 shown below. When you plug in, make sure any external power supply is turned off.
 
-<img src="/uploads/robomaster_type_a_board.PNG" alt="robomaster board" width=400>
+<img src="uploads/robomaster_type_a_board.PNG" alt="robomaster board" width=400>
 
 Once everything is plugged in successfully, if this is the first time using an ST-Link, you should
 try to upload some code to insure this works before trying to debug. To do so, with VSCode open in
-the [project folder](/Miscellaneous-and-Brainstorming/Definitions#vscode-project-folder) for
-whichever repository you are trying to build type <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>,
-then select "Tasks: Run Task", then "Program - Debug". If you are successful, the command prompt
-should look something like this:
+the [project folder](Definitions#vscode-project-folder) for whichever repository you are trying to
+build type <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>, then select "Tasks: Run Task", then
+"Program - Debug". If you are successful, the command prompt should look something like this:
 
 ```
 scons: Reading SConscript files ...   
@@ -81,8 +80,8 @@ a few questions that you should ask yourself:
 
 - Does your code build?
 - Are you in the correct repository? By this I mean have you opened the [project
-  folder](/Miscellaneous-and-Brainstorming/Definitions#vscode-project-folder) in VSCode and not any
-  other folder. It is common to confuse the project folder with a similarly named sub-folder.
+  folder](Definitions#vscode-project-folder) in VSCode and not any other folder. It is common to
+  confuse the project folder with a similarly named sub-folder.
 - Is the ST-Link connected properly? On windows, go to device manager to insure the ST-Link is
   recognized by your device.
 - Did you properly install the ST-Link V2 driver? It is not enough to just download the driver. An
@@ -175,8 +174,7 @@ useful. If you still have trouble uploading ask other members.
 
 Suppose you have successfully uploaded code to the MCB. Let us move on to debugging. Debugging via
 the ST-Link has been integrated into both aruw-edu and the main repository. To start a debug
-session, open the [VSCode project
-folder](/Miscellaneous-and-Brainstorming/Definitions#vscode-project-folder). Next navigate to the
+session, open the [VSCode project folder](Definitions#vscode-project-folder). Next navigate to the
 debug panel (<kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>D</kbd>). Click on the green run button to
 start the debug session. If successful, the session will be in a paused state and you will see the
 debug tool shown below. If you need to turn on an external power supply, do so now.

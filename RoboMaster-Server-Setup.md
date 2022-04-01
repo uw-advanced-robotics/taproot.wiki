@@ -24,7 +24,7 @@ if you are running the RoboMaster server on a Windows 10 machine.
      my download."
    - After downloading the `.zip` file, extract it and add the `bin` directory to your path
      environment variable (if you do not know how to add something to your path, see
-     [Windows-Setup](/System-Setup-Guides/Windows-Setup.md), step 4).
+     [Windows-Setup](Windows-Setup.md), step 4).
    - In the directory that contains the `bin` directory, add a `data` directory and add `mysql.ini`.
 
      <img src='/uploads/mysql-dir.PNG'>

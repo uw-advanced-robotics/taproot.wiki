@@ -18,7 +18,7 @@ When you start working on one of our repositories, the first step is to clone it
 Bash terminal (in the start menu, search for "Git Bash" and select the application that comes up).
 See the image of the application below.
 
-<img src="/uploads/git_bash_application.png" alt="git bash" class="center" height="200">
+<img src="uploads/git_bash_application.png" alt="git bash" class="center" height="200">
 
 In Git Bash, you must then navigate to where you would like the repository to be downloaded to. Out
 of personal preference, I like to keep all my ARUW-related repositories together. To navigate, type
@@ -31,7 +31,7 @@ setting up an SSH key on your device. If https clone fails, see [this ssh
 tutorial](https://docs.gitlab.com/ee/ssh/) to set up an SSH key for cloning. You will then click on
 the link under "Clone with SSH" once the key is set up.
 
-<img src="/uploads/aruw-edu-clone.PNG" alt="aruw edu clone">
+<img src="uploads/aruw-edu-clone.PNG" alt="aruw edu clone">
 
 Next `cd` into the repository.
 
@@ -82,14 +82,14 @@ I will explain one way of pushing your code to the branch you currently have che
 2. You can now type `git status` if you would like to see the files that are changed. These files
    are not yet staged, so you must stage them. You can either stage changes individually by typing `
    git add filename` or just stage all changes by typing ` git add .`. Alternatively, with the
-   [VSCode project folder](/Miscellaneous-and-Brainstorming/Definitions#vscode-project-folder) open,
-   navigating to the "source control" tab will allow you to see how the changes you have made
-   compare to the changes on the upstream branch (i.e. the server). There are a lot of helpful
-   VSCode features, but in particular, to add files, similar to `git add filename`, you can click
-   the "+" next to the file. Additionally, selecting a file from the source control panel will show
-   you the changes you have made locally. The local changes will be on the right and upstream file
-   on the left. Additions will be in green and deletions in red. <br><br>
-   <img src="/uploads/source-control-diff-image.PNG" alt="vscode-source-control"> <br>
+   [VSCode project folder](Definitions#vscode-project-folder) open, navigating to the "source
+   control" tab will allow you to see how the changes you have made compare to the changes on the
+   upstream branch (i.e. the server). There are a lot of helpful VSCode features, but in particular,
+   to add files, similar to `git add filename`, you can click the "+" next to the file.
+   Additionally, selecting a file from the source control panel will show you the changes you have
+   made locally. The local changes will be on the right and upstream file on the left. Additions
+   will be in green and deletions in red. <br><br>
+   <img src="uploads/source-control-diff-image.PNG" alt="vscode-source-control"> <br>
 
 5. Now you must commit the staged changes. Type `git commit -m "Type a message describing what
    changes have been made."`

@@ -111,7 +111,7 @@ To add one or more directories to `PATH`:
 
     <details>
     <summary>Click to see screenshot</summary>
-    <img src="/uploads/windows_path_environment_var.jpg" height="500px">
+    <img src="uploads/windows_path_environment_var.jpg" height="500px">
     </details>
   - Click "New" and paste in the absolute path to the folder you want to add. Usually, it's a path
     to a folder called `bin`, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`. You can do this for
@@ -119,11 +119,11 @@ To add one or more directories to `PATH`:
 
     <details>
     <summary>Click to see screenshot</summary>
-    <img src="/uploads/windows_env_var_new_button.jpg" height="500px">
+    <img src="uploads/windows_env_var_new_button.jpg" height="500px">
     </details>
 
     <details>
     <summary>Click to see screenshot</summary>
-    <img src="/uploads/windows_env_var_new_path_entry.jpg" height="500px">
+    <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
     </details>
   - Click "Ok" twice

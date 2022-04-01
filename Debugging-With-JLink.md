@@ -39,22 +39,21 @@ If you have not done so already, download and install the software. You will nee
 Pack](https://www.segger.com/downloads/jlink/?#J-LinkSoftwareAndDocumentationPack). Please **do
 not** download the beta version. Once downloaded, run the installer.
 
-In the repository's [project
-folder](/Miscellaneous-and-Brainstorming/Definitions#vscode-project-folder) you are working in,
-build the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> +
+In the repository's [project folder](Definitions#vscode-project-folder) you are working in, build
+the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> +
 <kbd>p</kbd>, then select "Tasks: Run Task", then "Build - Debug".
 
 Open Ozone. This is a stand alone graphical debugger. It is a bit old and not as nice as VSCode, but
 it gets the job done.
 
 You should see a prompt like what is shown below. Select "Create new project". <br><br>
-    <img src="/uploads/ozone_new_project.PNG" alt="Ozone new project"> <br><br>
+    <img src="uploads/ozone_new_project.PNG" alt="Ozone new project"> <br><br>
 
 From here you will be prompted to select a device. Below "Device", click the "...". <br><br>
-    <img src="/uploads/ozone_new_project_device.PNG" alt="Ozone new project device"> <br><br>
+    <img src="uploads/ozone_new_project_device.PNG" alt="Ozone new project device"> <br><br>
 
 Into the search window that pops up, type in "STM32F427II" and double click on the result. <br><br>
-    <img src="/uploads/ozone_new_project_device_select.PNG" alt="Ozone new project device select">
+    <img src="uploads/ozone_new_project_device_select.PNG" alt="Ozone new project device select">
     <br><br>
 
 Click next (no Peripherals are necessary).
@@ -62,7 +61,7 @@ Click next (no Peripherals are necessary).
 The next page will prompt for connection settings. Select "SWD" for "Target Interface" and "USB" for
     "Host Interface". For "Target Interface Speed", no particular speed is required, but 10 MHz is
     what I use. The final settings are below. <br><br>
-    <img src="/uploads/ozone_new_project_settings.PNG" alt="Ozone new project settings"> <br><br>
+    <img src="uploads/ozone_new_project_settings.PNG" alt="Ozone new project settings"> <br><br>
 
 Click next. The setup will now prompt you for ELF file. In the project file you are working in, find
 the `.elf` file associated with the build you just completed above. For taproot, this file will be
@@ -86,7 +85,7 @@ we can cover some important information that you should now to be successful whi
    right of the power button, you should see a play button, a reset button, a step over, step into,
    and step out of button. You will see that the green highlight indicates where in the program the
    debugger is paused. Currently, it is paused at the start of the `main()` function. <br><br>
-   <img src="/uploads/ozone_upload_page.PNG" alt="Ozone upload page"> <br>
+   <img src="uploads/ozone_upload_page.PNG" alt="Ozone upload page"> <br>
 
 4. If you want to set any breakpoints, do so now. To set a breakpoint, click on one of the grey
    circles to the next of your code. To start running the program click the run button next to the
@@ -109,12 +108,12 @@ we can cover some important information that you should now to be successful whi
    important thing on this list. The way Ozone works, if you upload code with breakpoints set in the
    Ozone debugger, you have now uploaded faulty code that will likely hang at random places in
    memory. You have effectively bricked the MCB. It is useless until you can wipe its memory again,
-   which isn't hard but its annoying (see [how to wipe an MCB](How-to-Chip-Erase-the-MCB)) If I want
-   to se a breakpoint, I upload the code to the MCB (step 2 of [how to debug](#how-to-debug)) then
-   set the breakpoint after uploading. While executing, once the breakpoint has been utilized and I
-   don't need it anymore, I remove it. Be sure to keep track of what breakpoints you have set so you
-   don't forget to remove them. In fact, **if I know I'm just going to be doing a bunch of step
-   through debugging I'll use an ST-Link.**
+   which isn't hard but its annoying (see [how to wipe an MCB](todo)) If I want to se a breakpoint,
+   I upload the code to the MCB (step 2 of [how to debug](#how-to-debug)) then set the breakpoint
+   after uploading. While executing, once the breakpoint has been utilized and I don't need it
+   anymore, I remove it. Be sure to keep track of what breakpoints you have set so you don't forget
+   to remove them. In fact, **if I know I'm just going to be doing a bunch of step through debugging
+   I'll use an ST-Link.**
 4. If you ever are asked to upload new firmware to the J-Link, **don't**.
 
 ## Debugging: tips and tricks
