@@ -18,7 +18,7 @@ if you are running the RoboMaster server on a Windows 10 machine.
    - Download the latest version of [MySQL](https://dev.mysql.com/downloads/mysql/). Download the
      Windows (x86, 64-bit), ZIP archive.
 
-      <img src='/uploads/sql-installer.PNG'>
+      <img src='./uploads/sql-installer.PNG'>
 
    - If redirected to another page asking for you to sign in, you can select "no thanks, just start
      my download."
@@ -27,7 +27,7 @@ if you are running the RoboMaster server on a Windows 10 machine.
      [Windows-Setup](Windows-Setup.md), step 4).
    - In the directory that contains the `bin` directory, add a `data` directory and add `mysql.ini`.
 
-     <img src='/uploads/mysql-dir.PNG'>
+     <img src='./uploads/mysql-dir.PNG'>
    - In the newly created `mysql.ini`, add the following:
       ```ini
       [mysql]
@@ -66,29 +66,29 @@ if you are running the RoboMaster server on a Windows 10 machine.
    settings page (to navigate to this page, hit the Windows button and type "Ethernet settings" and
    hit enter). Note that seeing "Unidentified network: No Internet" is expected.
 
-   <img src='/uploads/ethernet-page.PNG'>
+   <img src='./uploads/ethernet-page.PNG'>
 
 6. Set the IP address of your computer to "192.168.1.2". To do this, while in the "Ethernet
    settings" page (see previous instruction), click on "Change adapter options" on the right hand
    side of the page. While in this page, select "Ethernet", then select "Properties".
 
-   <img src='/uploads/ethernet-adapter-options.PNG'>
+   <img src='./uploads/ethernet-adapter-options.PNG'>
 
-   <img src='/uploads/ethernet-status-page.PNG'>
+   <img src='./uploads/ethernet-status-page.PNG'>
 
    In the properties page scroll down and double click on "Internet Protocol Version 4 (TCP/IPv4)"
 
-   <img src='/uploads/ethernet-properties.PNG'>
+   <img src='./uploads/ethernet-properties.PNG'>
 
    In the IPV4 Properties, select "Use the following IP address", and then set the IP address to
    "192.168.1.2" and the Subnet mask to "255.255.255.0" (as shown below).
 
-   <img src='/uploads/ipv4-properties.PNG'>
+   <img src='./uploads/ipv4-properties.PNG'>
 
 7. Turn off your firewall. Click the Windows button then type in "Windows Defender Firewall" and hit
    enter. From this page, select "Turn Windows Defender Firewall on or off."
 
-   <img src='/uploads/firewall-off.png'>
+   <img src='./uploads/firewall-off.png'>
 
 8. Start the MySQL server if you have not done so already. In a command prompt running as
    administrator, type `net start mysql`.
@@ -106,7 +106,7 @@ if you are running the RoboMaster server on a Windows 10 machine.
 If you run into the following issue when attempting to connect your a robot to the server, try
 turning off your firewall and restarting your computer with firewalls turned off.
 
-<img src='/uploads/server-firewall-bug.png'>
+<img src='./uploads/server-firewall-bug.png'>
 
 ## Setting up a NetGear Router
 
