@@ -106,7 +106,7 @@ if you are running the RoboMaster server on a Windows 10 machine.
 If you run into the following issue when attempting to connect your a robot to the server, try
 turning off your firewall and restarting your computer with firewalls turned off.
 
-<img src='./uploads/server-firewall-bug.png'>
+<img src='./uploads/server-firewall-bug.PNG'>
 
 ## Setting up a NetGear Router
 
