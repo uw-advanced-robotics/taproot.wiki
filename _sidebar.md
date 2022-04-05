@@ -42,5 +42,6 @@
 - [Style Guide](C++-ARUW-Style-Guide)
 - [Unit Test Guide](Unit-Test-Guide)
 - [Definitions](Definitions)
+- [DT7 Remote Firmware](DT7-Firmware-Upgrading)
 
 _Submit edits to this wiki via the [taproot-wiki-review repo](https://gitlab.com/aruw/controls/taproot-wiki-review)._
