@@ -8,7 +8,7 @@ The following will go over the process of upgrading/changing firmware for the DT
 
 The only tool needed is the DJI RC Assistant found here: https://www.dji.com/downloads/softwares/assistant-dt7-dr16-rc-system
 
-## Steps to install Robomaster firmware:
+## Steps to install RoboMaster firmware:
 0. Plug in the DT7 remote to the computer using a USB mini-b cable
 1. Open RC Assistant and navigate to the "Info" page: 
 <img src="uploads/RCTool_1.png" alt="RCTool 1" class="center" height="200">  
