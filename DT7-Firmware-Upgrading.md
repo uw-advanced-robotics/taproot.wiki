@@ -1,8 +1,8 @@
 ## Overview
 
 The following will go over the process of upgrading/changing firmware for the DT7 between drone mode and RoboMaster mode. The DT7 has two main types of firmware as of 4/4/22:
-1. v1.0.2.26 for DJI drone flight controllers
-2. v3.0.3.7 for RoboMaster client
+- v1.0.2.26 for DJI drone flight controllers
+- v3.0.3.7 for RoboMaster client
 
 ## Required Software
 
