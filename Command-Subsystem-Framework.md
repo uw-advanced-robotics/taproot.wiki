@@ -112,7 +112,11 @@ Currently the following types of remote maps are supported:
 The command mapper is designed such that when a command is mapped, instead of creating a new command
 and then deleting it when it is finished running, the same command is re-used when the remote
 mapping is met multiple times to avoid dynamic allocation. It is therefore very important that
-**state is properly reset in every `Command`'s `initialize` and `end` functions**
+**state is properly reset in every `Command`'s `initialize` and `end` functions.**
+
+For safety reasons, the command mapper will only allow you to use an instance of a command in a
+single mapping object. If you have multiple inputs which you'd like to map the same command, create
+two different instances (separate variables) and use one in each mapping.
 
 Some concrete examples of remote mappings are as follows:
 - A press mapping is met and a command scheduled when the left switch is in the up position. When
