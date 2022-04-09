@@ -45,6 +45,16 @@ The below instructions have been tested on macOS Catalina 10.15.7 on an x86 proc
    cd ../../ # Do not forget this step
    ```
 
+1. Install `clang-format-10`:
+
+   Download it from here: https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.0/clang+llvm-10.0.0-x86_64-apple-darwin.tar.xz
+
+   Place the downloaded `clang+llvm-10.0.0-x86_64-apple-darwin` in a good location and add the path `bin` directory to your `.zshrc` file:
+
+   ```sh
+   export PATH="/path/to/Users/stlp/uw/aruw/repos/clang+llvm-10.0.0-x86_64-apple-darwin/bin:$PATH"
+   ```
+
 Visit the README of the repo you are working in to find next steps. You'll want to:
 - Clone your repository
 - Build the project and run the tests to confirm your environment is set up correctly
