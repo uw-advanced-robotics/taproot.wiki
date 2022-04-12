@@ -20,8 +20,12 @@
 - [Debugging With J-Link](Debugging-With-JLink)
 - [Git Tutorial](Git-Tutorial)
 - [How to Chip Erase the MCB](How-to-Chip-Erase-the-MCB)
+
+**RoboMaster Tools**
+
 - [RoboMaster Server Setup](RoboMaster-Server-Setup)
 - [RoboMaster Client Setup](RoboMaster-Client-Setup)
+- [DT7 Remote Firmware](DT7-Firmware-Upgrading)
 
 **Software Profiling**
 
@@ -42,6 +46,5 @@
 - [Style Guide](C++-ARUW-Style-Guide)
 - [Unit Test Guide](Unit-Test-Guide)
 - [Definitions](Definitions)
-- [DT7 Remote Firmware](DT7-Firmware-Upgrading)
 
 _Submit edits to this wiki via the [taproot-wiki-review repo](https://gitlab.com/aruw/controls/taproot-wiki-review)._
