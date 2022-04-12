@@ -20,8 +20,12 @@
 - [Debugging With J-Link](Debugging-With-JLink)
 - [Git Tutorial](Git-Tutorial)
 - [How to Chip Erase the MCB](How-to-Chip-Erase-the-MCB)
+
+**RoboMaster Tools**
+
 - [RoboMaster Server Setup](RoboMaster-Server-Setup)
 - [RoboMaster Client Setup](RoboMaster-Client-Setup)
+- [DT7 Remote Firmware](DT7-Firmware-Upgrading)
 
 **Software Profiling**
 
