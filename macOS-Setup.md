@@ -22,7 +22,7 @@ The below instructions have been tested on macOS Catalina 10.15.7 on an x86 proc
    brew install openocd --HEAD
 
    # install host gcc compiler and boost lib for tests
-   brew install boost gcc cmake
+   brew install boost gcc-11 cmake
    ```
 
 1. Choose a directory to store your source code. `repos` is a good choice:

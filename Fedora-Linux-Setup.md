@@ -2,7 +2,7 @@
 
 1. Install system dependencies as follows:
     ```sh
-    sudo dnf install python pip scons git doxygen make automake gcc gcc-c++ stlink \ 
+    sudo dnf install python pip scons git doxygen make automake gcc-11 gcc-11-c++ stlink \ 
                 openocd kernel-devel boost-devel python3-virtualenv \
                 arm-none-eabi-gcc-cs arm-none-eabi-gcc-cs-c++
     ```

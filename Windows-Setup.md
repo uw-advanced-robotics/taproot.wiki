@@ -47,7 +47,7 @@ Download/install the following tools:
 
   Official download: https://winlibs.com/
 
-  Download the latest "UCRT" Win64 version as a ZIP file.
+  Download the latest <u>GCC 11.X.X "UCRT" Win64</u> version as a ZIP file.
 
   Unzip it to a known location and [follow the instructions below](#appendix-adding-directories-to-your-path)
   to add the `mingw64/bin` directory to your PATH. The full path should look like
