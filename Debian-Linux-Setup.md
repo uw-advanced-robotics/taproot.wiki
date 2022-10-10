@@ -62,7 +62,7 @@ distributions. Older Ubuntu versions are likely to _not_ work due to missing mod
 
    ```sh
    sudo apt-get install git make cmake libusb-1.0-0-dev
-   sudo apt-get install gcc-11 build-essential
+   sudo apt-get install gcc build-essential
    git clone https://github.com/texane/stlink
    cd stlink
    cmake .
