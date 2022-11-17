@@ -5,19 +5,19 @@ J-Link over an ST-Link, a setup guide, and debugging-related information.
 
 ## Prerequisites
 
-- Read [debugging safety information](./Debugging-Safety-Information).
-- Read the [ST-Link tutorial](./Debugging-With-STLink).
+- Read [Debugging Safety Information](./Debugging-Safety-Information).
+- Read the [ST-Link Tutorial](./Debugging-With-STLink).
 
 ## Why use a J-Link
 
 The ST-Link is an effective tool for uploading code to an MCB and for step-through debugging. While
 debugging embedded systems, however, it is sometimes useful to watch variables while the code is
-running, that is, without pausing execution. This is the main reason why our team has J-Links. One
-is able to watch variables "live" at fast rates. There is software to support the ST-Link for live
+running, that is, without pausing execution. This is the main reason why our team has J-Links. You
+are able to watch variables "live" at fast rates. There is software to support the ST-Link for live
 variable debugging, but it is not compatible with C++ and the ST-Link's data transfer speed is quite
-slow compared to the J-Links we have. In addition to live variable watch, using a stand along
-graphical debugger called Ozone, the same debugging features that are present in VSCode's
-Cortex-Debug extension are available.
+slow compared to the J-Links we have. In addition to live variable watching, we use a stand alone 
+graphical debugger called Ozone which provides the same features present in VSCode's Cortex-Debug 
+extension.
 
 ### Advantages
 
