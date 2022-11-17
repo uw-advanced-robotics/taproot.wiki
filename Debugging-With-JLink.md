@@ -24,11 +24,11 @@ extension.
 - Watch variables live without having to pause the program.
 - Graph primitive types live.
 - Export graphed variables in csv format.
-- Unlimited breakpoints.
+- Use unlimited breakpoints.
 
 ### Disadvantages
 
-- Breakpoints are buggy (more on this below).
+- Breakpoints are buggy (more on this in **How to Debug**).
 - Somewhat cumbersome to use since it is not built into VSCode.
 - Somewhat antiquated and annoying user interface.
 
@@ -80,7 +80,7 @@ we can cover some important information that you should now to be successful whi
    external power must be provided. Either plug in the MCB to a battery or use the micro USB port on
    the MCB.
 2. In your Ozone project, click on the green power button in the top left of the screen. If the
-   debugger asks about emulation settings, the J-Link is not connected properly.
+   debugger asks about emulation settings, the J-Link is not connected properly. Once you press the green power   button and the J-link has connected, the `.elf` will be flashed to the MCB. It will automatically erase and overwrite previously written code.
 3. The green button should have now been replaced by a red power button. See the image below. To the
    right of the power button, you should see a play button, a reset button, a step over, step into,
    and step out of button. You will see that the green highlight indicates where in the program the
