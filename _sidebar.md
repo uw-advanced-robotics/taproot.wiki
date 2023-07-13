@@ -41,6 +41,10 @@
 - [Docker Container Setup](Docker-Container-Setup)
 - (deprecated) [Windows WSL Setup](Windows-WSL-Setup)
 
+**Control System Design Notes**
+
+- [Simple Turret Control](Simple-Turret-Control)
+
 **Miscellaneous and Brainstorming**
 
 - [Style Guide](C++-ARUW-Style-Guide)
