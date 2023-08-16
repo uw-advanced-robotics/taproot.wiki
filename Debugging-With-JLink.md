@@ -5,30 +5,30 @@ J-Link over an ST-Link, a setup guide, and debugging-related information.
 
 ## Prerequisites
 
-- Read [debugging safety information](./Debugging-Safety-Information).
-- Read the [ST-Link tutorial](./Debugging-With-STLink).
+- Read [Debugging Safety Information](./Debugging-Safety-Information).
+- Read the [ST-Link Tutorial](./Debugging-With-STLink).
 
 ## Why use a J-Link
 
 The ST-Link is an effective tool for uploading code to an MCB and for step-through debugging. While
 debugging embedded systems, however, it is sometimes useful to watch variables while the code is
-running, that is, without pausing execution. This is the main reason why our team has J-Links. One
-is able to watch variables "live" at fast rates. There is software to support the ST-Link for live
+running, that is, without pausing execution. This is the main reason why our team has J-Links. You
+are able to watch variables "live" at fast rates. There is software to support the ST-Link for live
 variable debugging, but it is not compatible with C++ and the ST-Link's data transfer speed is quite
-slow compared to the J-Links we have. In addition to live variable watch, using a stand along
-graphical debugger called Ozone, the same debugging features that are present in VSCode's
-Cortex-Debug extension are available.
+slow compared to the J-Links we have. In addition to live variable watching, we use a stand alone 
+graphical debugger called Ozone which provides the same features present in VSCode's Cortex-Debug 
+extension.
 
 ### Advantages
 
 - Watch variables live without having to pause the program.
 - Graph primitive types live.
 - Export graphed variables in csv format.
-- Unlimited breakpoints.
+- Use unlimited breakpoints.
 
 ### Disadvantages
 
-- Breakpoints are buggy (more on this below).
+- Breakpoints are buggy (more on this [here](#how-to-debug)).
 - Somewhat cumbersome to use since it is not built into VSCode.
 - Somewhat antiquated and annoying user interface.
 
@@ -79,8 +79,11 @@ we can cover some important information that you should now to be successful whi
 1. Connect a J-Link to the MCB and your computer. The J-Link does not provide power to the MCB, so
    external power must be provided. Either plug in the MCB to a battery or use the micro USB port on
    the MCB.
+
+   <img src="uploads/robomaster_type_a_board.PNG" alt="robomaster board" width=400>
+   
 2. In your Ozone project, click on the green power button in the top left of the screen. If the
-   debugger asks about emulation settings, the J-Link is not connected properly.
+   debugger asks about emulation settings, the J-Link is not connected properly. **Once you press the green power button and the J-link has connected, the `.elf` will be flashed to the MCB. It will automatically erase and overwrite previously written code.**
 3. The green button should have now been replaced by a red power button. See the image below. To the
    right of the power button, you should see a play button, a reset button, a step over, step into,
    and step out of button. You will see that the green highlight indicates where in the program the
