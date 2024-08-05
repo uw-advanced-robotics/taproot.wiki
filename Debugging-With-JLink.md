@@ -111,7 +111,7 @@ we can cover some important information that you should now to be successful whi
    important thing on this list. The way Ozone works, if you upload code with breakpoints set in the
    Ozone debugger, you have now uploaded faulty code that will likely hang at random places in
    memory. You have effectively bricked the MCB. It is useless until you can wipe its memory again,
-   which isn't hard but its annoying (see [how to wipe an MCB](todo)) If I want to se a breakpoint,
+   which isn't hard but its annoying (see [how to wipe an MCB](./How-to-Chip-Erase-the-MCB)) If I want to se a breakpoint,
    I upload the code to the MCB (step 2 of [how to debug](#how-to-debug)) then set the breakpoint
    after uploading. While executing, once the breakpoint has been utilized and I don't need it
    anymore, I remove it. Be sure to keep track of what breakpoints you have set so you don't forget
